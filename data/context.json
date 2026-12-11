@@ -1,0 +1,251 @@
+{
+ "crime_year": 2025,
+ "insurance_year": 2024,
+ "state": {
+  "premium_median": 1811.0,
+  "premium_mean": 2000,
+  "premium_counties": 57,
+  "violent_per_1k": 4.3,
+  "property_per_1k": 17.44,
+  "counties": 58
+ },
+ "county": {
+  "county": "San Joaquin",
+  "premium": 1450.0,
+  "median_home_value": 519776.0,
+  "premium_pct_of_home_value": 0.28,
+  "premium_rank": 51,
+  "violent_per_1k": 6.23,
+  "property_per_1k": 17.75,
+  "violent_rank": 3,
+  "property_rank": 10,
+  "crime_change_10yr_pct": -36.4,
+  "pop_2025": 814956.0
+ },
+ "places": {
+  "0622790": {
+   "crime_agency": "Escalon Police Department",
+   "crime_coverage": "own",
+   "crime_pop": 7359,
+   "violent_per_1k": 1.9,
+   "property_per_1k": 7.88,
+   "pop_2025": 7359
+  },
+  "0661026": {
+   "crime_agency": "Ripon Police Department",
+   "crime_coverage": "own",
+   "crime_pop": 15996,
+   "violent_per_1k": 1.56,
+   "property_per_1k": 6.25,
+   "pop_2025": 15996
+  },
+  "0649582": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": 29048
+  },
+  "0642202": {
+   "crime_agency": "Lodi Police Department",
+   "crime_coverage": "own",
+   "crime_pop": 68468,
+   "violent_per_1k": 4.98,
+   "property_per_1k": 22.04,
+   "pop_2025": 68468
+  },
+  "0645484": {
+   "crime_agency": "Manteca Police Department",
+   "crime_coverage": "own",
+   "crime_pop": 94951,
+   "violent_per_1k": 3.41,
+   "property_per_1k": 13.27,
+   "pop_2025": 94951
+  },
+  "0640704": {
+   "crime_agency": "Lathrop Police Department",
+   "crime_coverage": "own",
+   "crime_pop": 38791,
+   "violent_per_1k": 2.32,
+   "property_per_1k": 12.09,
+   "pop_2025": 38791
+  },
+  "0680238": {
+   "crime_agency": "Tracy Police Department",
+   "crime_coverage": "own",
+   "crime_pop": 98776,
+   "violent_per_1k": 1.99,
+   "property_per_1k": 13.73,
+   "pop_2025": 98776
+  },
+  "0675000": {
+   "crime_agency": "Stockton Police Department",
+   "crime_coverage": "own",
+   "crime_pop": 323077,
+   "violent_per_1k": 10.36,
+   "property_per_1k": 22.78,
+   "pop_2025": 323077
+  },
+  "0677595": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0641558": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0678232": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0600156": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0682562": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0603209": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0638065": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0616651": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0678568": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0656798": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0623630": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0628182": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0626028": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0686230": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0649180": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0683626": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0614708": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0641670": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0642104": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  },
+  "0619440": {
+   "crime_agency": "San Joaquin County Sheriff (unincorporated + contract cities)",
+   "crime_coverage": "sheriff",
+   "crime_pop": 167538,
+   "violent_per_1k": 4.12,
+   "property_per_1k": 11.0,
+   "pop_2025": null
+  }
+ }
+}
